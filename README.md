@@ -7,7 +7,9 @@
   <li>Sharpening skills in <strong>Backend Development</strong></li>
   <li>Advancing in <strong>Data Structures & Algorithms (DSA)</strong></li>
 </ul>
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vkdev456&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 ---
 
 <h3 align="left">🛠 Languages and Tools</h3>
